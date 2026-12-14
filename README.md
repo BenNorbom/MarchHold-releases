@@ -1,9 +1,10 @@
-# MarchHold releases
+# MarchHold
 
-Installers for **MarchHold**, a first-person medieval strategy game where you command your village by talking to it.
+**MarchHold** is a first-person medieval strategy game where you command your village by talking to it.
 
-- **Download:** grab `MarchHold-Setup-<version>.exe` from [Releases](https://github.com/BenNorbom/MarchHold-releases/releases), or visit https://bennorbom.github.io/marchhold/
-- **Updates:** the game checks this page and offers new versions from the main menu.
-- **Bugs and feedback:** open an issue here.
+The game is in a **closed beta**. Installers are no longer published here.
 
-The game's source code is private.
+- **Join the beta:** apply at https://playmarchhold.com/. Once you're approved you can sign in there and download.
+- **Already playing?** Sign in on https://playmarchhold.com/ with your game account to download the latest version. From 1.4.4 on, the game updates itself while you're signed in.
+
+This repository only holds `online.json`, which tells the game where its online servers are.
